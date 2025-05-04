@@ -65,6 +65,7 @@ curl -v \
 
 
 A autenticação segue o padrão Basic Authentication.
+
 A MIC espera um código de resposta HTTP **200**, sem corpo.
 
 [Link para a documentação do modelo da API](https://app.swaggerhub.com/apis/micsistemas-9cd/OrdemCarregamento/1.0.0)
