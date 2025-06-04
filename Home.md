@@ -7,7 +7,7 @@ Definição de padrão de integração requerido pela MIC Sistemas para recepç�
 
 ## Detalhamento
 ***
-A MIC Sistemas criou um padrão de API requerido para o **Operador Portuário** que deseja receber as Ordens da Carregamento via integração.
+A MIC Sistemas criou um padrão de API requerido para o **Operador Portuário** que deseja receber as Ordens de Carregamento via integração.
 
 O Operador Portuário, que deseja que a MIC envie as Ordens de Carregamento via integração, **deverá construir uma API** seguindo o seguinte padrão para que a aplicação da MIC possa se conectar e enviar as OCs de forma automática.
 
